@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "天正暖通 冷库制图"
+  short_description: "天正暖通冷库制冷工程绘图：平面图/系统图/管道/设备"
+  default_prompt: "Use $tianzheng-cold-storage to help me draw cold storage engineering drawings in Tianzheng HVAC."

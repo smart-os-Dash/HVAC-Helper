@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "冷库设计软件操作指南"
+  short_description: "AutoCAD/天正暖通/CoolPack/SOLKANE软件操作"
+  default_prompt: "Use $refrigeration-software to help me learn how to use design software for cold storage design."

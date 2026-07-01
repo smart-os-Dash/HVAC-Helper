@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "专业冷库设计师 (Cold Storage Designer)"
+  short_description: "专业冷库制冷系统设计：计算/选型/AutoCAD/天正/循环分析"
+  default_prompt: "Use $cold-storage-design as a professional cold storage design engineer to complete my cold storage refrigeration system design project."

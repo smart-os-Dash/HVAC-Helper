@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "AutoCAD 冷库制图"
+  short_description: "AutoCAD冷库工程绘图：平面图/系统图/管道图/出图"
+  default_prompt: "Use $cad-cold-storage to help me draw cold storage engineering drawings in AutoCAD."
